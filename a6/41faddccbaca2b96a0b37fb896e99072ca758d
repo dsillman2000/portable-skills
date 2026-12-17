@@ -1,0 +1,16 @@
+.gitignore
+  h_4cc74772b10fd4 1
+radio-channel.md
+  h_4cc74772b10fd4 1-180
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "a641faddccbaca2b96a0b37fb896e99072ca758d",
+  "prompts": {},
+  "humans": {
+    "h_4cc74772b10fd4": {
+      "author": "dsillman2000 <dsillman2000@yahoo.com>"
+    }
+  }
+}
